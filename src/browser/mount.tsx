@@ -28,7 +28,7 @@ export function mount(options: NakasOptions = {}): NakasHandle {
 
     const host = document.createElement("div");
     // Layout-less host: the fixed layer lives in the shadow DOM.
-    host.style.cssText = "all:initial";
+    host.style.cssText = "all: initial; display: contents;";
     document.body.append(host);
     const root = createRoot(attachNakasShadow(host));
     root.render(<NakasApp config={resolveConfig(options)} />);
