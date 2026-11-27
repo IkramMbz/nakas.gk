@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.4.3 - Overhaul
+## 0.4.4 - Overhaul
 
 **Breaking changes**
 
